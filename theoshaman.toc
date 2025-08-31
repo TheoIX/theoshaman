@@ -1,0 +1,5 @@
+## Interface: 11200
+## Title: TheoShaman
+## Notes: Smart Fire Nova → Magma Totem Cast Logic
+## Version: 1.0
+theoshaman.lua
